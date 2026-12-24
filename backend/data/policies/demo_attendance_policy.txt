@@ -1,0 +1,24 @@
+[DEMO DOCUMENT — FOR DEMONSTRATION ONLY]
+Institution: AcadOS Institute of Technology (Synthetic Demo)
+Document: Academic Attendance & Examination Eligibility Policy
+Policy Code: ACAD-ATT-2026-01
+Effective Term: Odd Semester 2026-27
+
+1. Minimum Attendance Requirement
+Every undergraduate engineering student is expected to maintain at least 75% attendance in each registered subject and overall across the semester to be eligible for End-Semester Examinations (ESE).
+
+2. Condonation Band (65% to 74.99%)
+Students whose attendance falls between 65% and 74.99% may apply for academic condonation review through their faculty advisor. Condonation is evaluated on a case-by-case basis and is not automatic. Supporting documents (such as medical certificates or institutional event approvals) should be submitted before the internal assessment freeze date.
+
+3. Early Academic Support & Recovery (< 75%)
+When a student's attendance in any subject drops below 75% or declines sharply over two consecutive weeks, the department initiates supportive early intervention:
+- Faculty advisor check-in within 5 working days.
+- Personalized weekly lecture recovery plan prioritizing high-risk subjects.
+- Peer mentoring or lab catch-up sessions where appropriate.
+Note: AcadOS recommendations are purely supportive and advisory. No automatic disciplinary actions are ever imposed by the system.
+
+4. Cancelled Lectures and Official Adjustments
+Cancelled lectures do not count toward conducted lectures in attendance percentage calculations. Official institutional holidays and university-approved workshops are excluded from the denominator.
+
+5. High-Attendance Incentive (>= 85%)
+Students maintaining at least 85% attendance across all core subjects receive priority eligibility for research assistantships, capstone tracks, and departmental honors seminars.

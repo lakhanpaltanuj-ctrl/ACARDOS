@@ -1,0 +1,22 @@
+[DEMO DOCUMENT — FOR DEMONSTRATION ONLY]
+Institution: AcadOS Institute of Technology (Synthetic Demo)
+Document: Academic Support, Grading & Remediation Guidelines
+Policy Code: ACAD-SUP-2026-02
+Effective Term: Odd Semester 2026-27
+
+1. Continuous Assessment Structure
+Each core 4-credit subject is evaluated through:
+- Quiz 1 (20 marks)
+- Mid-Semester Exam (30 marks)
+- Quiz 2 / Lab Evaluation (20 marks)
+- Internal Total = 70 marks (scaled proportionally for departmental analytics)
+A score below 50% in any internal assessment triggers an academic support flag for that subject.
+
+2. Declining Performance Review
+If a student's subject score drops by 12 or more percentage points between consecutive assessments (for example, from Quiz 1 to Mid-Sem, or Mid-Sem to Quiz 2), the faculty advisor should recommend targeted concept revision, office hours, and practice problem sets.
+
+3. Leave Notification Guidelines
+Students planning leave of 2 or more consecutive days should simulate their attendance impact in AcadOS before submitting an advance intimation to their advisor. Advance intimation does not automatically mark attendance as present, except under approved medical or institutional duty policies.
+
+4. Academic Integrity & Support Ethics
+All academic interventions must preserve student privacy, explain objective risk factors transparently, and focus on constructive recovery steps.

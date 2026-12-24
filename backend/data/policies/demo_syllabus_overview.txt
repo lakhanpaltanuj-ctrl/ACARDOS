@@ -1,0 +1,26 @@
+[DEMO DOCUMENT — FOR DEMONSTRATION ONLY]
+Institution: AcadOS Institute of Technology (Synthetic Demo)
+Document: Computer Engineering Core Syllabus Overview (Semester 5)
+Policy Code: ACAD-SYL-2026-03
+Effective Term: Odd Semester 2026-27
+
+Subjects Covered:
+1. Artificial Intelligence (CS501, 4 Credits)
+   Key Modules: Search algorithms (A*, Minimax), Knowledge representation, Probabilistic reasoning & Bayesian networks, Machine learning fundamentals, Neural networks & ethics.
+   Recommended Study Focus: Implement search/planning problems weekly and practice heuristic derivation.
+
+2. Database Management Systems (CS502, 4 Credits)
+   Key Modules: ER modeling, Relational algebra & SQL, Normalization (1NF to BCNF), Transactions & concurrency control (2PL, MVCC), Indexing (B+ trees) and query optimization.
+   Recommended Study Focus: Write complex SQL joins/subqueries and drill normalization proofs.
+
+3. Computer Networks (CS503, 4 Credits)
+   Key Modules: OSI & TCP/IP stack, Subnetting & CIDR, Routing algorithms (OSPF, BGP), Transport layer (TCP congestion control, UDP), Application protocols (HTTP/3, DNS, TLS).
+   Recommended Study Focus: Practice subnetting math, TCP state transitions, and packet-trace analysis.
+
+4. Cloud Computing (CS504, 3 Credits)
+   Key Modules: Virtualization & containers, Cloud service models (IaaS/PaaS/SaaS), Distributed storage, Autoscaling & load balancing, Serverless architectures, Cloud security.
+   Recommended Study Focus: Hands-on architecture labs and comparing consistency/availability trade-offs.
+
+5. Theory of Computation (CS505, 4 Credits)
+   Key Modules: Finite automata (DFA/NFA), Regular expressions & Pumping Lemma, Context-Free Grammars (CFG) & Pushdown Automata, Turing Machines, Decidability & NP-completeness.
+   Recommended Study Focus: Daily proof drills, automaton construction, and reduction exercises.
