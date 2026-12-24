@@ -2,6 +2,10 @@
 
 Early academic support for students and mentors. This hackathon demo uses synthetic student records and illustrative policy documents. Do not enter real student data.
 
+**[Open the AcadOS live demo](https://ram-number-spec-shell.trycloudflare.com/)**
+
+This temporary link works while the demo server and Cloudflare tunnel are running.
+
 ## What to try
 
 - Compare attendance projections, assessment trends and recovery options.
