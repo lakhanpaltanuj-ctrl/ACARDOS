@@ -14,7 +14,7 @@ Explore your attendance, check the evidence and plan your next move with a mento
 
 ## Demo accounts
 
-[Open AcadOS](https://ram-number-spec-shell.trycloudflare.com/) and sign in as Rohan first. Then switch to his mentor to see the same case from the other side.
+[Open AcadOS](https://acados-live.vercel.app/) and sign in as Rohan first. Then switch to his mentor to see the same case from the other side.
 
 | Role | Institutional email | Demo password |
 | :--- | :--- | :--- |
@@ -22,7 +22,7 @@ Explore your attendance, check the evidence and plan your next move with a mento
 | **Faculty mentor** | `siddharth.joshi@acados.edu.demo` | `AcadOS_Faculty#2026_Mentor!` |
 
 > [!NOTE]
-> These accounts are shared. Student records are synthetic and policies are illustrative. Use fictional data only. The Cloudflare link is temporary. If the server is offline, [watch the video](https://youtu.be/eHEQ9SgyJAU) or [run the demo locally](#run-the-full-demo).
+> These accounts are shared. Student records are synthetic and policies are illustrative. Use fictional data only. The Cloudflare link is temporary. If the server is offline, [watch the video](https://youtu.be/eHEQ9SgyJAU) or [run the demo locally](https://acados-live.vercel.app/).
 
 ## Can Rohan still reach 75%?
 
