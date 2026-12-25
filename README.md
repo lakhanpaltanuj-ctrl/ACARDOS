@@ -6,7 +6,7 @@
 
 Explore your attendance, check the evidence and plan your next move with a mentor.
 
-<a href="https://ram-number-spec-shell.trycloudflare.com/"><strong>Launch live demo ↗</strong></a> &nbsp; · &nbsp; <a href="https://youtu.be/eHEQ9SgyJAU"><strong>▶ Watch on YouTube</strong></a> &nbsp; · &nbsp; <a href="#demo-accounts">Demo accounts</a> &nbsp; · &nbsp; <a href="#run-the-full-demo">Setup</a>
+<a href="https://acados-live.vercel.app/"><strong>Launch live demo ↗</strong></a> &nbsp; · &nbsp; <a href="https://youtu.be/eHEQ9SgyJAU"><strong>▶ Watch on YouTube</strong></a> &nbsp; · &nbsp; <a href="#demo-accounts">Demo accounts</a> &nbsp; · &nbsp; <a href="#run-the-full-demo">Setup</a>
 
 <a href="https://youtu.be/eHEQ9SgyJAU"><img src="https://i.ytimg.com/vi/eHEQ9SgyJAU/mqdefault.jpg" width="480" alt="Watch the AcadOS walkthrough on YouTube"></a>
 
@@ -22,7 +22,7 @@ Explore your attendance, check the evidence and plan your next move with a mento
 | **Faculty mentor** | `siddharth.joshi@acados.edu.demo` | `AcadOS_Faculty#2026_Mentor!` |
 
 > [!NOTE]
-> These accounts are shared. Student records are synthetic and policies are illustrative. Use fictional data only. The Cloudflare link is temporary. If the server is offline, [watch the video](https://youtu.be/eHEQ9SgyJAU) or [run the demo locally](https://acados-live.vercel.app/).
+> These accounts are shared. Student records are synthetic and policies are illustrative. Use fictional data only. Demo changes may reset when Vercel starts a new server instance. If the site is offline, [watch the video](https://youtu.be/eHEQ9SgyJAU) or [run the demo locally](#run-the-full-demo).
 
 ## Can Rohan still reach 75%?
 
@@ -87,7 +87,7 @@ The launcher serves React and FastAPI together on 127.0.0.1 port 8019. Login ses
 cloudflared tunnel --protocol http2 --edge-ip-version 4 --url http://127.0.0.1:8019
 ~~~
 
-Open the generated HTTPS URL. Stop the tunnel after the demo and update the link above if the URL changes. Never expose the Ollama port. This setup is for demonstrations only.
+Open the generated HTTPS URL. Stop the tunnel after your local demo. Never expose the Ollama port. This setup is for demonstrations only.
 
 ## Run the tests
 
@@ -99,4 +99,4 @@ Tests use temporary synthetic data and simulated inference. They do not measure 
 
 ---
 
-[Back to top](#acados) · [Live demo](https://ram-number-spec-shell.trycloudflare.com/) · [YouTube walkthrough](https://youtu.be/eHEQ9SgyJAU)
+[Back to top](#acados) · [Live demo](https://acados-live.vercel.app/) · [YouTube walkthrough](https://youtu.be/eHEQ9SgyJAU)
